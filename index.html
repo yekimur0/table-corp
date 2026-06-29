@@ -1,0 +1,469 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      :root {
+        --primary-color: #2563eb;
+        --bg-color: #f8fafc;
+        --text-color: #1e293b;
+        --border-color: #e2e8f0;
+        --row-hover: #f1f5f9;
+        --header-bg: #ffffff;
+        --category-bg: #f1f5f9;
+      }
+
+      body {
+        font-family:
+          "Inter",
+          -apple-system,
+          BlinkMacSystemFont,
+          "Segoe UI",
+          Roboto,
+          sans-serif;
+        background-color: var(--bg-color);
+        color: var(--text-color);
+        display: flex;
+        justify-content: center;
+        padding: 40px 20px;
+        margin: 0;
+      }
+
+      .table-container {
+        width: 100%;
+        max-width: 1000px;
+        background: white;
+        border-radius: 16px;
+        box-shadow:
+          0 10px 25px -5px rgba(0, 0, 0, 0.1),
+          0 8px 10px -6px rgba(0, 0, 0, 0.1);
+        overflow: hidden;
+        border: 1px solid var(--border-color);
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        text-align: left;
+        font-size: 14px;
+      }
+
+      thead tr {
+        background-color: var(--header-bg);
+        border-bottom: 2px solid var(--border-color);
+      }
+
+      th,
+      td {
+        padding: 16px 20px;
+        border-bottom: 1px solid var(--border-color);
+      }
+
+      th {
+        font-weight: 600;
+        color: #64748b;
+        text-transform: uppercase;
+        font-size: 12px;
+        letter-spacing: 0.05em;
+      }
+
+      tbody tr {
+        transition: all 0.2s ease;
+      }
+
+      tbody tr:hover {
+        background-color: var(--row-hover);
+        transform: scale(1.002);
+        box-shadow: inset 4px 0 0 var(--primary-color);
+      }
+
+      tr.category-row {
+        background-color: var(--category-bg);
+        font-weight: 700;
+        color: var(--primary-color);
+      }
+
+      tr.category-row td {
+        padding: 12px 20px;
+      }
+
+      p {
+        margin: 0;
+      }
+
+      @media (max-width: 768px) {
+        .table-container {
+          overflow-x: auto;
+        }
+        th,
+        td {
+          padding: 12px 15px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="table-container">
+      <table>
+        <colgroup>
+          <col />
+          <col />
+          <col />
+          <col />
+          <col />
+          <col />
+          <col />
+        </colgroup>
+        <tbody>
+          <tr>
+            <td>
+              <p>Толщина, мм</p>
+            </td>
+            <td>
+              <p>Вес, г/м²</p>
+            </td>
+            <td>
+              <p>U-фактор (W/м²·°C)</p>
+            </td>
+            <td>
+              <p>Прозрачный</p>
+            </td>
+            <td>
+              <p>Молочный</p>
+            </td>
+            <td>
+              <p>Белый</p>
+            </td>
+            <td>
+              <p>Бронзовый</p>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <p>Полигаль ПРАКТИЧНЫЙ</p>
+            </td>
+            <td>
+              <br />
+            </td>
+            <td>
+              <br />
+            </td>
+            <td>
+              <br />
+            </td>
+            <td>
+              <br />
+            </td>
+            <td>
+              <br />
+            </td>
+            <td>
+              <br />
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <p>4</p>
+            </td>
+            <td>
+              <p>650</p>
+            </td>
+            <td>
+              <p>39</p>
+            </td>
+            <td>
+              <p>82 %</p>
+            </td>
+            <td>
+              <p>32 %</p>
+            </td>
+            <td>
+              <p>25 %</p>
+            </td>
+            <td>
+              <p>42 %</p>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <p>6</p>
+            </td>
+            <td>
+              <p>1 100</p>
+            </td>
+            <td>
+              <p>36</p>
+            </td>
+            <td>
+              <p>80 %</p>
+            </td>
+            <td>
+              <p>32 %</p>
+            </td>
+            <td>
+              <p>25 %</p>
+            </td>
+            <td>
+              <p>42 %</p>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <p>8</p>
+            </td>
+            <td>
+              <p>1 300</p>
+            </td>
+            <td>
+              <p>33</p>
+            </td>
+            <td>
+              <p>80 %</p>
+            </td>
+            <td>
+              <p>32 %</p>
+            </td>
+            <td>
+              <p>25 %</p>
+            </td>
+            <td>
+              <p>42 %</p>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <p>10</p>
+            </td>
+            <td>
+              <p>1 450</p>
+            </td>
+            <td>
+              <p>30</p>
+            </td>
+            <td>
+              <p>79 %</p>
+            </td>
+            <td>
+              <p>32 %</p>
+            </td>
+            <td>
+              <p>25 %</p>
+            </td>
+            <td>
+              <p>42 %</p>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <p>Полигаль СТАНДАРТ</p>
+            </td>
+            <td>
+              <br />
+            </td>
+            <td>
+              <br />
+            </td>
+            <td>
+              <br />
+            </td>
+            <td>
+              <br />
+            </td>
+            <td>
+              <br />
+            </td>
+            <td>
+              <br />
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <p>4</p>
+            </td>
+            <td>
+              <p>800</p>
+            </td>
+            <td>
+              <p>39</p>
+            </td>
+            <td>
+              <p>82 %</p>
+            </td>
+            <td>
+              <p>32 %</p>
+            </td>
+            <td>
+              <p>25 %</p>
+            </td>
+            <td>
+              <p>42 %</p>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <p>6</p>
+            </td>
+            <td>
+              <p>1 300</p>
+            </td>
+            <td>
+              <p>36</p>
+            </td>
+            <td>
+              <p>80 %</p>
+            </td>
+            <td>
+              <p>32 %</p>
+            </td>
+            <td>
+              <p>25 %</p>
+            </td>
+            <td>
+              <p>42 %</p>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <p>8</p>
+            </td>
+            <td>
+              <p>1 500</p>
+            </td>
+            <td>
+              <p>33</p>
+            </td>
+            <td>
+              <p>80 %</p>
+            </td>
+            <td>
+              <p>32 %</p>
+            </td>
+            <td>
+              <p>25 %</p>
+            </td>
+            <td>
+              <p>42 %</p>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <p>10</p>
+            </td>
+            <td>
+              <p>1 700</p>
+            </td>
+            <td>
+              <p>30</p>
+            </td>
+            <td>
+              <p>79 %</p>
+            </td>
+            <td>
+              <p>32 %</p>
+            </td>
+            <td>
+              <p>25 %</p>
+            </td>
+            <td>
+              <p>42 %</p>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <p>Полигаль TITAN SKY</p>
+            </td>
+            <td>
+              <br />
+            </td>
+            <td>
+              <br />
+            </td>
+            <td>
+              <br />
+            </td>
+            <td>
+              <br />
+            </td>
+            <td>
+              <br />
+            </td>
+            <td>
+              <br />
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <p>10</p>
+            </td>
+            <td>
+              <p>1 750</p>
+            </td>
+            <td>
+              <p>24</p>
+            </td>
+            <td>
+              <p>79 %</p>
+            </td>
+            <td>
+              <p>–</p>
+            </td>
+            <td>
+              <p>25 %</p>
+            </td>
+            <td>
+              <p>42 %</p>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <p>16</p>
+            </td>
+            <td>
+              <p>2 500</p>
+            </td>
+            <td>
+              <p>21</p>
+            </td>
+            <td>
+              <p>72 %</p>
+            </td>
+            <td>
+              <p>–</p>
+            </td>
+            <td>
+              <p>32 %</p>
+            </td>
+            <td>
+              <p>30 %</p>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <p>20</p>
+            </td>
+            <td>
+              <p>3 000</p>
+            </td>
+            <td>
+              <p>19</p>
+            </td>
+            <td>
+              <p>72 %</p>
+            </td>
+            <td>
+              <p>–</p>
+            </td>
+            <td>
+              <p>32 %</p>
+            </td>
+            <td>
+              <p>30 %</p>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </body>
+</html>
