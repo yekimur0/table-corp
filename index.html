@@ -11,7 +11,7 @@
         --text-color: #1e293b;
         --border-color: #e2e8f0;
         --row-hover: #f1f5f9;
-        --header-bg: #ffffff;
+        --header-bg: #e1f0fa;
         --category-bg: #f1f5f9;
       }
 
@@ -50,17 +50,24 @@
         font-size: 14px;
       }
 
-      thead tr {
+      tr:first-child {
         background-color: var(--header-bg);
         border-bottom: 2px solid var(--border-color);
       }
 
-      th,
-      td {
-        padding: 16px 20px;
-        border-bottom: 1px solid var(--border-color);
+      tr:first-child td p {
+        font-weight: 600;
+        color: #000000;
+        text-transform: uppercase;
+        font-size: 12px;
+        letter-spacing: 0.05em;
       }
 
+      th,
+      td {
+        padding: 14px 20px;
+        border-bottom: 1px solid var(--border-color);
+      }
       th {
         font-weight: 600;
         color: #64748b;
